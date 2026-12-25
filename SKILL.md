@@ -1,10 +1,6 @@
 ---
 name: chinese-app-benchmark
-description: >
-  Detect all user-facing workflows in the current repo/app, find the most similar Chinese apps
-  that solve the same problem, screenshot and analyze how each competitor addresses every workflow,
-  then propose and implement the fastest-gain UI improvements leveraging the existing codebase,
-  components, DB schema, and design tokens — without adding redundancy or new features.
+description: "Detect all user-facing workflows in the current repo/app, find the most similar Chinese apps that solve the same problem, screenshot and analyze how each competitor addresses every workflow"
 triggers:
   - "benchmark against Chinese apps"
   - "compare to 58同城"
